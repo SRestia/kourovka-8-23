@@ -1,0 +1,23 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+0df444a360eaa60ab8c11dca51a86af692955474
+'Independent823.A_onto_Z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Independent823.B_onto_Z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Independent823.extraSolvable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Independent823.originalAllUniverses.{u, v} :
+  ¬∀ (A : Type u) (B : Type v) [inst : Group.{u} A] [inst_1 : Group.{v} B],
+      SectionIso.{0, max v u} (DihedralGroup 9) (Prod.{u, v} A B) →
+        SectionIso.{0, u} (DihedralGroup 9) A ∨ SectionIso.{0, v} (DihedralGroup 9) B
+'Independent823.originalAllUniverses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Independent823.originalSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Independent823.infiniteA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Independent823.infiniteB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Independent823.orderCheck' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kovacs823.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kovacs823.explicit_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KovacsForm.exists_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KovacsInstance.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KovacsLamps.all_vectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kovacs823.explicit_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kovacs823.explicit_infinite_solvable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentGenerators823.checkExactPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndependentGenerators823.sameWitness' depends on axioms: [propext, Classical.choice, Quot.sound]

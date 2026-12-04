@@ -1,0 +1,11 @@
+# Sources for Problem 8.23
+
+**Problem.** L. G. Kovács posed Problem 8.23 in the eighth issue (1982) of the *Kourovka Notebook*. With $D$ the dihedral group of order 18, it asks whether a section isomorphic to $D$ in $A\times B$ forces such a section in $A$ or in $B$. The factors are arbitrary groups. A section of $G$ is a quotient $H/N$ with $H\leq G$ and $N\trianglelefteq H$. The fixed reference is page 28 of edition 21, edited by E. I. Khukhro and V. D. Mazurov. [Problem 8.23, arXiv:1401.0300v51, p. 28](https://arxiv.org/pdf/1401.0300v51#page=28)
+
+**Locally finite factors.** A. V. Vasil’ev and S. V. Skresanov proved the implication when both factors are locally finite, meaning that each finitely generated subgroup is finite. Their theorem covers every nontrivial semidirect product of a cyclic $p$-group by a cyclic group of order $q$, for distinct primes $p,q$. Taking the orders to be 9 and 2 gives Kovács’ dihedral group. They also credit Vasil’ev with an earlier proof for finite factors and dihedral targets. *Algebra and Logic* **55** (2016), 340–344. [Authors’ theorem and attribution, p. 1](https://arxiv.org/pdf/1609.08322v1#page=1) · [Journal article](https://doi.org/10.1007/s10469-016-9404-7)
+
+**Unrestricted factors.** Each explicit factor in this project maps onto the infinite cyclic group by taking the height coordinate. The time shift has height one and infinite order, so each factor falls outside the locally finite case. The main proof constructs the section in the product and excludes it in every subgroup of either factor. [Explicit proof](proof.zh.md) · [Concrete Lean theorem](../proof/KovacsFinal.lean) · [Checks of both height maps](../verification/Independent823.lean)
+
+For the separate geometric argument, the cited results on random subgroups and peripheral fillings appear at their points of use. The proof and review record identifies the construction underlying the Lean certificate. [Geometric construction and references](geometric-construction.md) · [Provenance and review](../verification/provenance-and-review.md)
+
+Skresanov’s 2018 study of hypocritical groups characterizes the relevant section property for finite factors in Lemma 1 and comments on the non-locally finite case of Problem 8.23 on page 306. [Skresanov, 2018](https://doi.org/10.17377/semi.2018.15.027)

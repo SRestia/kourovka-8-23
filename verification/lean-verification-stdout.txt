@@ -1,0 +1,50 @@
+Fresh Linux staging replay of the public source layout.
+Dependency checkouts and their compiled libraries were reused.
+The project build directory was absent before lake build.
+
+$ lean --version
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+[exit 0]
+
+$ lake build
+✔ [1306/1317] Built KovacsOriginalAudit (5.4s)
+✔ [1307/1317] Built Kovacs823 (5.8s)
+✔ [1308/1317] Built KovacsForm (5.9s)
+✔ [1309/1317] Built KovacsGroups (6.8s)
+✔ [1310/1317] Built KovacsSolvable (1.4s)
+✔ [1311/1317] Built KovacsInstance (1.5s)
+✔ [1312/1317] Built KovacsExclude (1.7s)
+✔ [1313/1317] Built KovacsFinal (1.3s)
+✔ [1314/1317] Built KovacsGeneration (1.5s)
+✔ [1315/1317] Built KovacsLamps (1.4s)
+✔ [1316/1317] Built KovacsFactorProperties (1.3s)
+Build completed successfully (1317 jobs).
+[exit 0]
+
+$ lake env python3 tools/verify.py --properties
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Kovacs823.lean e18af0730f5cc525d309fc73c87299d6300c9de7a06e5c8cf2c64828916bcfd1
+KovacsForm.lean 19b39b5e8f82264e892efd79428e99ce8e81eeadcb1d1f77de343a2b390ce342
+KovacsGroups.lean 42f1600867780b3f6fb3745ed16c2b07c4510924d1fd7f17a233c681bc14b3d5
+KovacsInstance.lean 3d9371cb505c39a0844ae53ca65ab971ba2376e16c34a58f2da438e35136523b
+KovacsExclude.lean 0310f79fa28575705d05bb108113a56b4bc227953da02756a7b38e967b090afd
+KovacsFinal.lean 6a760464091357c8ca0ce31150700c218c9e608662deb8675d3375dc7b1d2878
+KovacsOriginalAudit.lean 5dc4c8e229dde1017258c65cc01dff99aaddcf69b4f9e4c6b21e05a8ef3c14bb
+KovacsSolvable.lean 00d86b7543f940f1885c5b9614c0b8a39dc30f5230d69eefbe309dfe1b17f091
+KovacsGeneration.lean 432c349dc4909e776156e03ea5fae8cbe070d0bdce14ce93050f01977c99c3c4
+KovacsLamps.lean 023ee5b83049ca3eb0f6dffb3a9394404572695237b3bbddbcaa75b127fb2797
+KovacsFactorProperties.lean 9d811cf4f24b13fc5075607f2135a64bd595afb8cb19ef021c762376dee10bd8
+Kovacs823.counterexample ['Classical.choice', 'Quot.sound', 'propext']
+CheckedEpimorphisms ['Classical.choice', 'Quot.sound', 'propext']
+CheckedQuotients ['Classical.choice', 'Quot.sound', 'propext']
+Kovacs823.explicit_generators ['Classical.choice', 'Quot.sound', 'propext']
+Kovacs823.explicit_infinite_solvable ['Classical.choice', 'Quot.sound', 'propext']
+CheckedGenerators ['Classical.choice', 'Quot.sound', 'propext']
+CheckedFactorProperties ['Classical.choice', 'Quot.sound', 'propext']
+Negative control rejected the conditional assembly lemma. Both original statements checked.
+[exit 0]
+
+$ python3 tools/check_explicit.py
+2178 sparse-form witnesses for each of the two sequences; 600 group-law samples; 401 nontrivial central commutators; image size 18
+[exit 0]

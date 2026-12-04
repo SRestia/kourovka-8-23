@@ -1,0 +1,305 @@
+% Compile twice with pdflatex. The bibliography is included below.
+\documentclass[12pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb}
+\usepackage[a4paper,textwidth=155mm,top=25mm,bottom=25mm,headheight=15pt,headsep=7mm]{geometry}
+\usepackage{microtype,xcolor}
+\definecolor{inkblue}{RGB}{29,74,100}
+\usepackage[colorlinks=true,allcolors=inkblue,pdfdisplaydoctitle=true,
+  pdftitle={A negative answer to Kourovka Notebook Problem 8.23},
+  pdfauthor={SRestia (AI-assisted research)},bookmarksnumbered=true]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\itshape A negative answer to Kourovka Notebook Problem 8.23}
+\fancyhead[R]{\small SRestia}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.25pt}
+\setlength{\parindent}{1.15em}
+\setlength{\parskip}{0.15em}
+\raggedbottom
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\DeclareMathOperator{\red}{red}
+\DeclareMathOperator{\height}{ht}
+\begin{document}
+\thispagestyle{plain}
+
+\begin{center}
+{\LARGE\bfseries A negative answer to\\[2pt] Kourovka Notebook Problem 8.23\par}
+\vspace{0.6em}
+{\large SRestia (AI-assisted research)\par}
+\vspace{0.25em}
+4 December 2026
+\end{center}
+
+\begin{abstract}
+We construct two infinite, two-generated solvable groups such that the
+dihedral group of order \(18\) is a section of their direct product and
+is a section of neither factor. Both groups admit an infinite cyclic
+quotient with nilpotent kernel of class at most two. An alternating
+form on finitely supported sequences over \(\mathbb F_3\) controls
+commutators in these kernels. The construction gives explicit generators
+for both factors and an explicit epimorphism from a subgroup of their
+product.
+\end{abstract}
+
+\section{The question}
+
+A \emph{section} of a group \(G\) is a quotient \(S/N\), where \(S\le G\)
+and \(N\trianglelefteq S\). Equivalently, a group \(D\) is a section of
+\(G\) if there is a surjective homomorphism \(S\to D\) for some subgroup
+\(S\le G\). Throughout, let
+\[
+ D=\langle r,s\mid r^9=s^2=1,\ srs^{-1}=r^{-1}\rangle,
+ \qquad R=\langle r\rangle .
+\]
+Thus \(D\) has order \(18\), and its rotation subgroup \(R\) has order \(9\).
+
+In 1982, L.~G. Kov\'acs asked whether \(D\), whenever it is a section
+of a direct product \(A\times B\), must be a section of at least one
+factor \cite{notebook}. Vasil'ev and Skresanov proved this implication
+when both factors are locally finite \cite{vs}. Skresanov later showed
+that, for a finite target, the implication for all finite factors is
+equivalent to \emph{hypocriticality}, and proved this property for \(D\)
+\cite[Lemma~1 and Theorem~1]{skresanov}. The finite case suffices for
+locally finite factors because lifts of \(r,s\) then generate a finite
+subgroup with finite projections. Each factor below contains a shift
+of infinite order.
+
+\begin{theorem}\label{thm:main}
+There exist two-generated infinite solvable groups \(A\) and \(B\)
+such that \(D\) is a section of \(A\times B\) and is a section of
+neither \(A\) nor \(B\).
+\end{theorem}
+
+The two factors have a common quotient by a subgroup of order three.
+On pairs with the same image in that quotient, the difference of the
+two coordinates modulo \(9\) supplies the rotation in \(D\).
+To exclude \(D\) as a section of a single factor, we compare cubes with
+commutators of elements in the kernel of its map onto \(\Z\).
+
+\section{An alternating form}
+Let \(F=\mathbb F_3\), let \(V=\bigoplus_{i\in\Z}F e_i\), and let
+\(T e_i=e_{i+1}\). The linear functional
+\(\chi(v)=\sum_i(-1)^iv_i\), for \(v=\sum_i v_i e_i\), satisfies
+\(\chi(e_0)=1\) and \(\chi(T^n v)=(-1)^n\chi(v)\).
+
+We specify the distances at which the form will be nonzero. On
+\(\N=\{0,1,\ldots\}\) use the pairing function
+\[
+ p(a,b)=
+ \begin{cases}
+   b^2+a      &\text{if }a<b,\\
+   a^2+a+b    &\text{if }a\ge b .
+ \end{cases}
+\]
+For \(\max(a,b)=q\), the two cases cover respectively
+\([q^2,q^2+q-1]\) and \([q^2+q,(q+1)^2-1]\), each integer occurring
+once. Hence \(p\) is a bijection from \(\N^2\) to \(\N\), and both
+\(a,b\le p(a,b)\). Write \(p^{-1}(n)=(u_n,w_n)\) and put
+\[
+ N_n=(n+4)!,\qquad M_n=N_n+u_n,\qquad
+ \alpha(m)=\mathbf 1_{\{M_n:n\ge0\}}(m)\in F \quad(m\in\Z).
+\]
+Since \(N_n\ge n+4\), we have \(N_{n+1}-N_n=(n+4)N_n>2n+1\).
+The intervals \(I_n=[N_n-n,N_n+n]\) are therefore disjoint and
+occur in increasing order. Each contains exactly one marked position,
+namely \(M_n\), since \(0\le u_n\le n\).
+
+For \(i<j\) set \(f(e_i,e_j)=(-1)^i\alpha(j-i)\). Set
+\(f(e_i,e_i)=0\) and extend by skew-symmetry and bilinearity. Finite
+support makes \(f\) an alternating form on \(V\). Shifting both indices
+by \(n\) preserves their distance and multiplies the sign by \((-1)^n\),
+so
+\begin{equation}\label{eq:sign}
+ f(T^n v,T^n w)=(-1)^n f(v,w) \qquad(n\in\Z).
+\end{equation}
+
+\begin{lemma}\label{lem:shift}
+For every nonzero \(v\in V\) and every positive integer \(d\), there
+is a positive integer \(k\) such that \(f(v,T^{kd}v)\ne0\).
+\end{lemma}
+\noindent\textit{Proof.}
+Let \(b,c\) be the least and greatest indices in the support of \(v\).
+Take \(h=c-b\) and \(n=p(h,d)\). Then \(u_n=h\) and \(n\ge h,d\).
+The integer \(N=N_n\) is greater than \(h\) and divisible by \(d\).
+Put \(k=N/d\). For \(b\le i,j\le c\) we have \(i<N+j\) and
+\(N+j-i\in I_n\). The only possible nonzero coefficient occurs when
+\(N+j-i=M_n=N+h\), which forces \(i=b\) and \(j=c\), including when
+\(b=c\). Consequently
+\[
+ f(v,T^{kd}v)
+   =\sum_{i,j=b}^{c}v_i v_j(-1)^i\alpha(N+j-i)
+   =(-1)^b v_bv_c\ne0 . \tag*{\(\square\)}
+\]
+
+\section{The two factors}
+
+Write \(C_9=\Z/9\Z\) additively and let \(\red:C_9\to F\) be reduction
+modulo three. For \(x\in F\) with integer representative \(\widetilde x\),
+put
+\[
+ \iota(x)=3\widetilde x\bmod 9,\qquad
+ \lambda(x)=6\widetilde x\bmod 9,\qquad
+ \beta(v,w)=\lambda(f(v,w)).
+\]
+The maps \(\iota,\lambda:F\to C_9\) are well-defined and additive,
+and \(\iota\) is injective. Since \(2\cdot6\equiv3\pmod 9\),
+\begin{equation}\label{eq:beta}
+ \beta(v,v)=0,\qquad \red(\beta(v,w))=0,\qquad
+ \beta(v,w)-\beta(w,v)=\iota(f(v,w)).
+\end{equation}
+Define a group \(P\) on \(V\times C_9\) by
+\[
+ (v,a)(w,b)=(v+w,\,a+b+\beta(v,w)).
+\]
+Associativity follows from the bilinear identity
+\(\beta(v,w)+\beta(v+w,z)=\beta(w,z)+\beta(v,w+z)\).
+The identity is \((0,0)\), and \((v,a)^{-1}=(-v,-a)\).
+By \eqref{eq:sign}, the map \((v,a)\mapsto(Tv,-a)\) is an
+automorphism. Form \(E=P\rtimes\Z\) using this action. Then
+\begin{equation}\label{eq:product}
+ (v,a,n)(w,b,m)
+   =(v+T^nw,\,a+(-1)^nb+\beta(v,T^nw),\,n+m).
+\end{equation}
+The last coordinate gives the height homomorphism \(\height:E\to\Z\).
+Define
+\begin{equation}\label{eq:factors}
+ \begin{aligned}
+ A&=\{(v,a,n)\in E:\red(a)=0\},\\
+ B&=\{(v,a,n)\in E:\red(a)=\chi(v)\}.
+ \end{aligned}
+\end{equation}
+Each condition is preserved under multiplication by \eqref{eq:product},
+since \(\red\circ\beta=0\) and \(\chi(T^n v)=(-1)^n\chi(v)\).
+The inverse \((-T^{-n}v,-(-1)^n a,-n)\) satisfies the corresponding
+condition as well. Thus \(A,B\le E\).
+
+The subgroup \(C=\{(0,0,0),(0,3,0),(0,6,0)\}\) has order three and
+is central in the height-zero subgroup of each factor. Conjugation by
+the shift \((0,0,1)\) inverts \(C\). For \(x=(v,a,0)\), \(y=(w,b,0)\),
+equations \eqref{eq:beta} and \eqref{eq:product} give
+\begin{equation}\label{eq:cubes}
+ x^3=(0,3a,0),\qquad
+ [x,y]=xyx^{-1}y^{-1}=(0,\iota(f(v,w)),0).
+\end{equation}
+In particular \(x^9=1\). Forgetting the \(C_9\)-coordinate gives a
+homomorphism \(\pi:E\to V\rtimes_T\Z\). It follows that for \(g\)
+of height \(n\), the conjugate \(gxg^{-1}\) has height zero and vector
+coordinate \(T^n v\).
+
+\section{A dihedral section of the product}
+
+Let \(H\le A\times B\) consist of the pairs with equal images under
+\(\pi\). For such a pair define
+\[
+ \Phi:H\longrightarrow D,\qquad
+ \big((v,a,n),(v,b,n)\big)\longmapsto r^{\,b-a}s^n .
+\]
+When two such pairs are multiplied, the \(\beta\)-terms in their two
+coordinates agree. If the original pairs have coordinate differences
+\(\delta,\varepsilon\) and heights \(n,m\), their product has
+difference \(\delta+(-1)^n\varepsilon\) and height \(n+m\). Since
+\[
+ r^\delta s^n r^\varepsilon s^m
+   =r^{\delta+(-1)^n\varepsilon}s^{n+m},
+\]
+\(\Phi\) is a homomorphism. Put
+\[
+ x_A=(e_0,0,0),\qquad x_B=(e_0,1,0),\qquad t=(0,0,1).
+\]
+As \(\chi(e_0)=1\), both \((x_A,x_B)\) and \((t,t)\) lie in \(H\).
+Their images are \(r\) and \(s\), respectively. Hence \(H/\ker\Phi\cong D\).
+
+\section{Excluding a dihedral section of either factor}
+
+Let \(X\) be either \(A\) or \(B\). Suppose some subgroup \(S\le X\)
+admits an epimorphism \(\psi:S\to D\). Put \(U=\ker(\height|_S)\).
+Then \(U\trianglelefteq S\), and \(S/U\) embeds in \(\Z\), so its
+quotient \(D/\psi(U)\) is abelian. Also \(D'=R\), since \(D/R\) is
+abelian and \([s,r]=r^{-2}\) generates \(R\). Thus \(R\le\psi(U)\).
+Every element of \(U\) has order dividing nine by \eqref{eq:cubes},
+whereas each element of \(D\setminus R\) is a reflection of order two.
+It follows that
+\begin{equation}\label{eq:rotations}
+ \psi(U)=R .
+\end{equation}
+In particular there is a \(g\in S\) of nonzero height. Replacing it
+by its inverse if necessary, take \(d=\height(g)>0\).
+
+\emph{The factor \(A\).}
+For \(x=(v,a,0)\in U\), the condition \(\red(a)=0\) gives \(3a=0\)
+in \(C_9\). Thus \(x^3=1\) by \eqref{eq:cubes}, contradicting
+\eqref{eq:rotations} since \(r\) has order nine.
+
+\newpage
+\noindent\emph{The factor \(B\).}
+Choose \(x=(v,a,0)\in U\) with \(\psi(x)=r\). As
+\(\psi(x^3)=r^3\ne1\), equation \eqref{eq:cubes} gives \(3a\ne0\).
+Thus \(\chi(v)=\red(a)\ne0\), in particular \(v\ne0\). Moreover,
+\(x^3\) generates \(C\). Hence \(C\le U\) and \(\psi\) is injective
+on \(C\), since it is nontrivial on this group of prime order.
+
+Apply Lemma~\ref{lem:shift} to \(v\) and \(d\), and put
+\(y=g^k x g^{-k}\) for the resulting \(k\). Then \(y\in U\) and its
+vector coordinate is \(T^{kd}v\). By \eqref{eq:cubes},
+\[
+ [x,y]=(0,\iota(f(v,T^{kd}v)),0)\in C\setminus\{1\}.
+\]
+Injectivity on \(C\) gives \(\psi([x,y])\ne1\). But
+\(\psi(x),\psi(y)\in R\) commute, so \(\psi([x,y])=1\).
+This excludes an epimorphism from any subgroup of either factor.
+
+\section{Generators and solvability}
+
+For \(X=A,B\), write \(K_X=\ker(\height|_X)\).
+The map \(K_X\to V\), \((v,a,0)\mapsto v\), has kernel \(C\) by
+\eqref{eq:factors}. The conjugates \(t^i x_X t^{-i}\), \(i\in\Z\),
+map to the basis vectors \(e_i\), so their images generate \(V\).
+Consequently \(K_X/C\cong V\), generated by these conjugates modulo \(C\).
+
+For \(A\), the first mark \(M_0=24\) already gives \(f(e_0,e_{24})=1\).
+By \eqref{eq:cubes}, \([x_A,t^{24}x_A t^{-24}]=(0,3,0)\) generates
+\(C\). For \(B\), the element
+\(x_B^3=(0,3,0)\) generates \(C\). Thus \(\langle x_X,t\rangle\)
+contains \(K_X\) and maps onto \(X/K_X\cong\Z\). We have proved
+\[
+ A=\langle x_A,t\rangle,\qquad B=\langle x_B,t\rangle .
+\]
+Both groups are infinite since \(\height(t)=1\).
+Equation \eqref{eq:cubes} gives \([K_X,K_X]\le C\le Z(K_X)\), so
+\(K_X\) is nilpotent of class at most two. Since \(X/K_X\) is infinite
+cyclic, \(X\) is solvable. This completes the proof
+of Theorem~\ref{thm:main}.
+
+\paragraph{Formalization.}
+The Lean~4 construction uses the same marked positions \(M_n\),
+multiplication \eqref{eq:product}, subgroups \eqref{eq:factors},
+and epimorphism \(\Phi\). In the namespace \texttt{Kovacs823},
+\texttt{explicit\_factors} proves the three section assertions, and
+\texttt{counterexample} negates the unrestricted question for groups in
+\texttt{Type 0}. The declaration \texttt{explicit\_generators} verifies
+the given generating pairs. The declaration \texttt{explicit\_infinite\_solvable}
+proves that both factors are infinite and solvable.
+
+\begin{thebibliography}{9}\small
+\bibitem{notebook}
+L.~G. Kov\'acs, Problem 8.23, in E.~I. Khukhro and V.~D. Mazurov
+(eds.), \emph{The Kourovka Notebook}, 8th issue (1982), reproduced in
+the \href{https://arxiv.org/pdf/1401.0300v51\#page=28}{21st issue
+(Novosibirsk, 2026), p.~28}.
+\bibitem{vs}
+A.~V. Vasil'ev and S.~V. Skresanov,
+\href{https://doi.org/10.1007/s10469-016-9404-7}{On L.~G. Kov\`acs'
+problem}, \emph{Algebra and Logic} \textbf{55} (2016), no.~4, 340--344.
+\href{https://arxiv.org/abs/1609.08322}{arXiv:1609.08322}.
+\bibitem{skresanov}
+S.~V. Skresanov,
+\href{https://www.mathnet.ru/eng/semr918}{On new examples of hypocritical groups},
+\emph{Siberian Electronic Mathematical Reports} \textbf{15} (2018), 305--313.
+\href{https://doi.org/10.17377/semi.2018.15.027}{doi:10.17377/semi.2018.15.027}.
+\end{thebibliography}
+\end{document}
