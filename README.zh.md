@@ -1,8 +1,10 @@
 # Kourovka Notebook 8.23 的反例
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24828141.svg)](https://doi.org/10.5281/zenodo.24828141)
+
 **Kovács 的问题在任意群情形下答案为否。** 可以显式构造两个二生成无限可解群 $A,B$，使得 $A\times B$ 的某个子群满射到 18 阶二面体群 $D_{18}$，而 $A$ 和 $B$ 各自都没有能满射到 $D_{18}$ 的子群。这里的“截群”指一个子群的商。[原题，第 28 页](https://arxiv.org/pdf/1401.0300v51#page=28) · [Lean 原题定理](proof/KovacsFinal.lean)
 
-[中文完整证明](docs/proof.zh.md) · [英文论文 PDF](paper/kovacs-8-23.pdf) · [LaTeX 源码](paper/kovacs-8-23.tex) · [English](README.md)
+[中文完整证明](docs/proof.zh.md) · [英文论文 PDF](paper/kovacs-8-23.pdf) · [LaTeX 源码](paper/kovacs-8-23.tex) · 预印本：[doi:10.5281/zenodo.24828141](https://doi.org/10.5281/zenodo.24828141) · [English](README.md)
 
 ## 构造的关键
 
