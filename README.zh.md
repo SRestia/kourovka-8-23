@@ -25,3 +25,5 @@ lake env python3 tools/verify.py --properties
 验证器会在空目录中从源码重建，检查“子群满射”和“子群的正规商同构”两种原题表述，再核查这两个具体因子的生成元、无限性和可解性。公理审计仅列出 `propext`、`Classical.choice`、`Quot.sound`。Windows 可将 `python3` 替换为 `python`。[构建说明](BUILD.md) · [单文件证明](standalone/README.md) · [独立复核](verification/README.md)
 
 问题由 L. G. Kovács 提出。SRestia 发布本次构造和 AI 辅助的 Lean 形式化。仓库分别记录了显式构造、另一条独立论证、形式化和审读的归属。[归属与审读](verification/provenance-and-review.md) · [发布前检索](verification/literature-check.md)
+
+从[首个公开提交](https://github.com/SRestia/kourovka-8-23/commit/a377c752679692f2a2a435f3fdda443b74305200)分别克隆到 Windows 和 Linux 后，两端均从空的本题构建目录编译通过，完成原题及公理核查、算术复算、单文件逐字节重建与直接编译。两次复算均复用了固定版本的公共依赖缓存。[Windows 记录](verification/public-clone-windows.txt) · [Linux 记录](verification/public-clone-linux.txt)
