@@ -1,4 +1,4 @@
-# Kourovka Notebook 8.23 的反例
+# Kourovka 8.23 · Kovács 的直积二面体截群问题：反例
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24828141.svg)](https://doi.org/10.5281/zenodo.24828141)
 
