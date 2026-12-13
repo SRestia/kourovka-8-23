@@ -29,3 +29,18 @@ The verifier rebuilds the proof from source in an empty directory. It checks the
 SRestia publishes the construction and its AI-assisted formalization. The question is due to Kovács. The repository records who developed the proofs, how the independent reviews were conducted, and which instance was formalized. [Provenance and review](verification/provenance-and-review.md) · [Prepublication literature check](verification/literature-check.md)
 
 Fresh Windows and Linux clones of the [first public commit](https://github.com/SRestia/kourovka-8-23/commit/a377c752679692f2a2a435f3fdda443b74305200) passed the modular build, the original-statement and axiom checks, the arithmetic samples, and byte-for-byte regeneration and direct compilation of the single-file proof. Both runs reused the pinned dependency caches. [Windows replay](verification/public-clone-windows.txt) · [Linux replay](verification/public-clone-linux.txt)
+
+## Difficulty in our project
+
+In our project this problem is rated **58/120, layer 3-high**.
+
+**How we score.** The score estimates how hard it is to solve the complete problem independently, starting from the public literature. It is subjective, with an error of about ±10. One AI model proposes the score and a model from another vendor challenges and adjusts it. The scale runs from 1 to 120 in six layers of 20 points, each split into low, medium and high thirds, with Millennium Prize problems at 120. Effort grows roughly by an order of magnitude per layer. Solved famous problems are placed by their difficulty before they were solved. Calibration points: Elizalde's Conjecture 6.2 ≈ 52 and Chen–Lin's Problem 6.2 ≈ 58.
+
+| Layer | Score | Typical effort | Reference examples |
+| --- | --- | --- | --- |
+| 1 | 1–20 | Textbook exercises | — |
+| 2 | 21–40 | Hours to days for a strong competitor | Hard olympiad problems |
+| 3 (low / medium / high) | 41–47 / 48–53 / 54–60 | Weeks to months for a strong PhD student or an expert | Problems posed at the end of papers; problem-column and Kourovka-type problems |
+| 4 (low / medium / high) | 61–67 / 68–73 / 74–80 | Months to years for experts, or large computations | R(4,5) = 25; nonexistence of a projective plane of order 10 |
+| 5 (low / medium / high) | 81–87 / 88–93 / 94–100 | Open for decades; breakthroughs by top teams | Sensitivity conjecture; four colour theorem; bounded prime gaps |
+| 6 (low / medium / high) | 101–107 / 108–113 / 114–120 | Central problems open for 50–100+ years up to Millennium level | Mordell conjecture; Fermat's Last Theorem; Poincaré conjecture |
