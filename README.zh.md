@@ -2,6 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24828141.svg)](https://doi.org/10.5281/zenodo.24828141)
 
+> **项目难度 · v1　58/120 · 3-high**　沿用原评，未纳入[本轮 v2 重评](https://github.com/SRestia/ai-for-math-research/blob/main/docs/scoring-v2.md)。
+
 **Kovács 的问题在任意群情形下答案为否。** 可以显式构造两个二生成无限可解群 $A,B$，使得 $A\times B$ 的某个子群满射到 18 阶二面体群 $D_{18}$，而 $A$ 和 $B$ 各自都没有能满射到 $D_{18}$ 的子群。这里的“截群”指一个子群的商。[原题，第 28 页](https://arxiv.org/pdf/1401.0300v51#page=28) · [Lean 原题定理](proof/KovacsFinal.lean)
 
 [中文完整证明](docs/proof.zh.md) · [英文论文 PDF](paper/kovacs-8-23.pdf) · [LaTeX 源码](paper/kovacs-8-23.tex) · 预印本：[doi:10.5281/zenodo.24828141](https://doi.org/10.5281/zenodo.24828141) · [English](README.md)
@@ -31,6 +33,10 @@ lake env python3 tools/verify.py --properties
 从[首个公开提交](https://github.com/SRestia/kourovka-8-23/commit/a377c752679692f2a2a435f3fdda443b74305200)分别克隆到 Windows 和 Linux 后，两端均从空的本题构建目录编译通过，完成原题及公理核查、算术复算、单文件逐字节重建与直接编译。两次复算均复用了固定版本的公共依赖缓存。[Windows 记录](verification/public-clone-windows.txt) · [Linux 记录](verification/public-clone-linux.txt)
 
 ## 本项目中的难度评级
+
+### v1 原始评级与分档
+
+第三、四层仍沿用 v1。本题没有 [v2 评分卡](https://github.com/SRestia/ai-for-math-research/blob/main/catalog/scores-v2.md)。
 
 在我们的项目中，这道题评为 **58/120，第 3-high 层**。
 
